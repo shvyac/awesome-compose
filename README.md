@@ -1,5 +1,7 @@
 # Awesome Compose [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+**English** | [日本語](README.ja.md)
+
 ![logo](awesome-compose.jpg)
 
 > A curated list of Docker Compose samples.
